@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-apps4agents MCP Directory is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://apps4agents.dev/
+apps4agents MCP Directory provides a searchable directory of remote Model Context Protocol (MCP) servers across various industries and market segments. It enables AI agents and developers to discover and connect to MCP endpoints, offering metadata such as server URLs, industry classifications, and access details. The service is hosted at apps4agents.dev and includes downloadable catalogs in CSV, JSON, and Markdown formats, as well as an OpenAPI description of its own API.
+
+**Areas:** Company · Directory · MCP · AI · Agents
+
+## apps4agents MCP Directory on APIs.io
+
+Everything profiled for apps4agents MCP Directory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apps4agents-dev/](https://apis.io/providers/apps4agents-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [apps4agents MCP Directory Catalog API](https://apis.io/apis/apps4agents-dev/apps4agents-dev-catalog-api/) — The Catalog API from apps4agents MCP Directory, for catalog.
+- [apps4agents MCP Directory Industries API](https://apis.io/apis/apps4agents-dev/apps4agents-dev-industries-api/) — The Industries API from apps4agents MCP Directory, for industries.
+- [apps4agents MCP Directory Search API](https://apis.io/apis/apps4agents-dev/apps4agents-dev-search-api/) — The Search API from apps4agents MCP Directory, for search.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [apps4agents MCP Directory Agentic Access](https://apis.io/agentic-access/apps4agents-dev/apps4agents-dev-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [CatalogEntry](https://apis.io/schemas/apps4agents-dev/apps4agents-dev-catalog-entry/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Apps4Agents Dev Context](https://apis.io/jsonld/apps4agents-dev/apps4agents-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [apps4agents MCP Directory API Rules](https://apis.io/rules/apps4agents-dev/apps4agents-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [apps4agents MCP Directory Domain Security](https://apis.io/security/apps4agents-dev/apps4agents-dev-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://apps4agents.dev/)
+
+## API Evangelist rating
+
+**Kin Score 28.2** — thin · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 68.3 |
+| Contract quality | 48.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 6.3 |
+| Access clarity | 0.0 |
+
+**Agent readiness 25.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 5.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/apps4agents-dev/](https://apis.io/providers/apps4agents-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for apps4agents MCP Directory: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/apps4agents-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
